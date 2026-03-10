@@ -7,7 +7,9 @@ import residentialImg from 'figma:asset/055ee3d9f7576780ed0228a4695d0a0a70da7b03
 import officeImg from 'figma:asset/0100adeaf6cae017e53e6a7ad06aaf637dd3f084.png';
 import storageImg from 'figma:asset/aaa0be49c8e72c6b0f90cec33263d9cb750af15c.png';
 import logoImg from 'figma:asset/f2313e1521d147a53f630572f83ad3167fa82b73.png';
-import officeRelocationImg from '../81be1de2-e4f2-4dfb-8fbf-0d28deb68f2d.jpg';
+import tvMountImg from 'figma:asset/447991092b642649a30e6459c34031850a5bbf21.png';
+import boxesImg from 'figma:asset/98e09c9e0284bcf64e69d2abb78d298470a45e02.png';
+import wrappedChairsImg from 'figma:asset/3f2c896acc63e69bf78719539fc5ac272d0c5f4d.png';
 
 const HERO_BG = "https://images.unsplash.com/photo-1656068218535-85db26125e13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxOYWlyb2JpJTIwS2VueWElMjBzdHJlZXQlMjBidXN5JTIwdHJhbnNwb3J0JTIwcGVvcGxlfGVufDF8fHx8MTc3MzA0MDE2MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral";
 const ABOUT_IMG = "https://images.unsplash.com/photo-1602697245559-168e404701a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxBZnJpY2FuJTIwbW92ZXJzJTIwY2FycnlpbmclMjBmdXJuaXR1cmUlMjBLZW55YXxlbnwxfHx8fDE3NzI3NzU4MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080";
@@ -22,19 +24,19 @@ export default function App() {
       icon: Home,
       title: "Residential Moving",
       description: "Professional home relocation services with care and precision. We handle everything from packing to unpacking.",
-      image: residentialImg
+      image: boxesImg
     },
     {
       icon: Building2,
       title: "Office Relocation",
       description: "Efficient business moving solutions to minimize downtime. We ensure your office is up and running quickly.",
-      image: officeRelocationImg
+      image: residentialImg
     },
     {
       icon: Package,
       title: "Packing Services",
       description: "Expert packing with quality materials to protect your belongings. We pack, label, and organize everything.",
-      image: "https://images.unsplash.com/photo-1600725935160-f67ee4f6084a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYWNraW5nJTIwYm94ZXMlMjBtb3Zpbmd8ZW58MXx8fHwxNzcyNzAxNDk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+      image: wrappedChairsImg
     },
     {
       icon: Truck,
@@ -184,14 +186,11 @@ export default function App() {
         </div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl">
-            <div className="inline-block bg-red-600 text-white px-3 py-1 rounded-full text-sm mb-4">
-              Office Relocation & Residential Moving
-            </div>
             <h1 className="text-4xl md:text-6xl mb-4">
               Your Trusted Moving Partner in Kenya
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-100">
-              Professional, reliable, and affordable moving services for homes, offices and businesses across Kenya
+              Professional, reliable, and affordable moving services for homes and businesses across Kenya
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button onClick={() => scrollToSection('contact')} size="lg" className="bg-red-600 text-white hover:bg-red-700">
@@ -334,7 +333,7 @@ export default function App() {
               <MessageCircle className="h-5 w-5 mr-2" />
               WhatsApp: 0720 490 152
             </Button>
-            <Button onClick={handleCall} size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+            <Button onClick={handleCall} size="lg" className="bg-white text-red-600 hover:bg-gray-100">
               <Phone className="h-5 w-5 mr-2" />
               Call Now
             </Button>
